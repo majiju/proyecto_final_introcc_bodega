@@ -1,0 +1,13 @@
+nivel  generacion                   soluciones    pasos  tropiezos   deduce   poda
+1      Generación 1 · a ciegas               1       62         30        0      0
+1      Generación 2 · con hilo               1        9         12        0      0
+1      Generación 3 · sin nombre             1        9         12        0      0
+2      Generación 1 · a ciegas               1     3774       2182        0      0
+2      Generación 2 · con hilo               1       76        125        0      0
+2      Generación 3 · sin nombre             1       76        125        0      0
+3      Generación 1 · a ciegas               1    48947      30886        0      0
+3      Generación 2 · con hilo               1      212        335        0      0
+3      Generación 3 · sin nombre             1      212        335        0      0
+4      Generación 1 · a ciegas               1   138321      80511        0      0
+4      Generación 2 · con hilo               1     1051       1785        0      0
+4      Generación 3 · sin nombre             1     1051       1785        0      0
