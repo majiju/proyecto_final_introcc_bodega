@@ -19,7 +19,16 @@ def regla_1(mundo, caso, estado, decision):
     return mundo.arrinconada(caso, destino)
 
 
-REGLAS = [regla_1]          # las reglas que usa el agente; para apagar una, quitenla de esta lista
+def regla_2(mundo, caso, estado, decision):
+    """Regla 2: no alcanzan los empujes para llevar las cajas a los muelles."""
+    caja_movida, lado = decision
+    destino = mundo.mover(caja_movida, lado)
+    cajas_nuevas = [destino if c == caja_movida else c for c in estado["cajas"]]
+    falta = sum(min(mundo.distancia(c, m) for m in caso["metas"]) for c in cajas_nuevas)
+    return falta > mundo.quedan(caso, estado) - 1
+
+
+REGLAS = [regla_1, regla_2]
 
 
 def descartada(mundo, caso, estado, decision):
