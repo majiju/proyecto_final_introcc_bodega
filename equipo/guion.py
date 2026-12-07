@@ -1,22 +1,17 @@
 # guion.py  ---  lo que dice el narrador de la pelicula
 #
-# Cada linea es (capitulo, evento, texto). El capitulo se cuenta desde 1. El evento es
-# el numero que muestra la pelicula abajo a la izquierda ("evento 12 de 45"); el evento 0
-# es el comienzo del capitulo. Para escribir una linea: pausen la pelicula donde pasa algo
-# que vale la pena explicar, miren el numero del evento y digan POR QUE el agente hizo eso.
-#
-# El narrador le habla a Pixie de tu, como un entrenador: burlon, pero de su lado.
-# Este guion es del nivel 3. Si cambian de nivel o de agente, los numeros cambian.
-NIVEL = 3
+# Vacio por ahora: el guion se escribe en la semana 4. El modelo esta en
+# ejemplo_cueva/guion.py. NIVEL es el nivel de la pelicula.
+NIVEL = 2
 GUION = [
-    (1, 0, "Hola, Pixie. No sabes nada de esta cueva, así que camina. Ya veremos qué pasa cuando se te apague el farol."),
-    (1, 13, "Primer pozo, Pixie. No lo viste venir. Y lo peor: tampoco lo vas a recordar."),
-    (2, 0, "Segunda generación. Ahora preguntas después de cada paso, y si algo falla te devuelves por el hilo."),
-    (2, 6, "Te caíste igual. Pero bien: seguiste el hilo, volviste a donde estabas y probaste otro camino."),
-    (2, 14, "Pixie... ¿otra vez? Tienes hilo, pero no tienes memoria."),
-    (3, 0, "Tercera generación. Ahora llevas una libreta: lo que aprendas de la cueva ya no se te olvida."),
-    (3, 6, "Una caída. Anótala, Pixie: ese pozo no lo vuelves a pisar."),
-    (3, 12, "¿Sientes la brisa? Solo te queda una casilla vecina sin revisar. El pozo tiene que estar ahí."),
-    (3, 14, "Eso. No diste el paso, y lo supiste sin caer."),
-    (3, 26, "Doce pasos, justo el aceite que tenías. Muy bien, Pixie. Ahora sigue buscando, por si hay otro camino."),
+    (1, 0, "Pixie, vas a ciegas: empujas cajas sin preguntar nada y solo cuando ya no queda qué decidir revisas si rompiste una regla,"),
+    (1, 2, "Este empuje manda una caja a una esquina que no es muelle. Como las cajas solo se empujan, ya nunca podrás sacarla de ahí,"),
+    (1, 7, "Cuatro empujes después de ese error, por fin preguntas. Todo lo que empujaste en medio fue trabajo perdido,"),
+    (2, 0, "Segunda generación: preguntas después de cada empuje, y si rompiste una regla te devuelves por el hilo y pruebas otra cosa,"),
+    (2, 2, "Aquí está la misma esquina de antes, pero ahora lo descubres justo al empujar y no sigues por ese camino,"),
+    (2, 221, "Nueve empujes y la carga despachada. La generación 2 llegó, pero tuvo que tropezar muchas veces para lograrlo,"),
+    (3, 0, "Tercera generación: antes de cada empuje te preguntas si por ahí puede haber una solución, y si no, ni lo intentas,"),
+    (3, 2, "La misma esquina, pero ahora la regla 1 te frena antes de empujar: una caja ahí nunca se podría sacar,"),
+    (3, 9, "La regla 2 cuenta: si los empujes que faltan para llevar cada caja a un muelle son más que los que te quedan, ni empiezas,"),
+    (3, 157, "Nueve empujes otra vez, pero en el evento 157. Y sigues buscando, por si hay otra solución,"),
 ]
