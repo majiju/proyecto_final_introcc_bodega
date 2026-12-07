@@ -1,4 +1,4 @@
-# Bitácora de IA de Danilo · Bodega
+# Bitácora de IA de heidan · Bodega
 
 Pedí apoyo para adelantar la parte individual y preparar la exposición. Estas son las comprobaciones que ejecutó el asistente con Python sobre la copia del equipo, a partir del commit `26bf1e4`.
 
@@ -17,4 +17,4 @@ Si se empuja esa caja hacia la derecha, llega a una esquina que no es muelle. Pa
 
 ## Práctica personal de la semana 2
 
-Queda por registrar una predicción equivocada hecha por Danilo antes de revelar la respuesta, con la razón del error. Los resultados anteriores son comprobaciones del asistente.
+Queda por registrar una predicción equivocada hecha por heidan antes de revelar la respuesta, con la razón del error. Los resultados anteriores son comprobaciones del asistente.
