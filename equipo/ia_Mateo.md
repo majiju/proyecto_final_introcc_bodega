@@ -10,3 +10,14 @@
 
 ## Regla de poda propuesta (Tarea 3)
 Si al empujar una caja hacia una casilla que no es un muelle esta queda contra dos paredes formando esquina, entonces ese movimiento se descarta sin explorar más por esa rama.
+
+---
+
+# Bitácora individual - Semana 3
+**Integrante:** Mateo
+**Mundo:** La bodega (nivel 2)
+
+## Análisis de una poda en la película (Tarea 2)
+* **Regla que produjo la poda:** `Regla 1: la caja queda arrinconada fuera de un muelle.`
+* **Qué intentó hacer el agente:** Pixie evaluó empujar una caja hacia una casilla pegada a dos paredes perpendiculares (una esquina) donde no hay ningún muelle de destino.
+* **Por qué esa decisión no llevaba a ninguna solución:** En *La bodega* las cajas solo se pueden empujar (no se halan ni se pueden rodear cuando quedan contra dos muros). Si una caja cae en esa esquina, queda completamente bloqueada para el resto de la partida y nunca podrá llegar a su muelle, por lo que explorar esa rama solo generaría tropiezos innecesarios.
