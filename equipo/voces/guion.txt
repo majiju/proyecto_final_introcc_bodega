@@ -1,32 +1,32 @@
 Guion del narrador. Guarden cada audio en esta carpeta con el nombre indicado (.mp3).
 
 g1_e000.mp3
-    Pixie, vas a ciegas: empujas cajas sin preguntar nada y solo cuando ya no queda qué decidir revisas si rompiste una regla,
+    Pixie, vas a ciegas: empujas cajas sin preguntar nada y solo cuando ya no queda qué decidir revisas si rompiste una regla.
 
 g1_e002.mp3
-    Este empuje manda una caja a una esquina que no es muelle. Como las cajas solo se empujan, ya nunca podrás sacarla de ahí,
+    Este empuje manda una caja a una esquina que no es muelle. Como las cajas solo se empujan, ya nunca podrás sacarla de ahí.
 
 g1_e007.mp3
-    Cuatro empujes después de ese error, por fin preguntas. Todo lo que empujaste en medio fue trabajo perdido,
+    Cuatro empujes después de ese error, por fin preguntas. Todo lo que empujaste en medio fue trabajo perdido.
 
 g2_e000.mp3
-    Segunda generación: preguntas después de cada empuje, y si rompiste una regla te devuelves por el hilo y pruebas otra cosa,
+    Segunda generación: preguntas después de cada empuje, y si rompiste una regla te devuelves por el hilo y pruebas otra cosa.
 
 g2_e002.mp3
-    Aquí está la misma esquina de antes, pero ahora lo descubres justo al empujar y no sigues por ese camino,
+    Aquí está la misma esquina de antes, pero ahora lo descubres justo al empujar y no sigues por ese camino.
 
 g2_e221.mp3
-    Nueve empujes y la carga despachada. La generación 2 llegó, pero tuvo que tropezar muchas veces para lograrlo,
+    Nueve empujes y la carga despachada. La generación 2 llegó, pero tuvo que tropezar muchas veces para lograrlo.
 
 g3_e000.mp3
-    Tercera generación: antes de cada empuje te preguntas si por ahí puede haber una solución, y si no, ni lo intentas,
+    Tercera generación: antes de cada empuje te preguntas si por ahí puede haber una solución, y si no, ni lo intentas.
 
 g3_e002.mp3
-    La misma esquina, pero ahora la regla 1 te frena antes de empujar: una caja ahí nunca se podría sacar,
+    La misma esquina, pero ahora la regla 1 te frena antes de empujar: una caja ahí nunca se podría sacar.
 
 g3_e009.mp3
-    La regla 2 cuenta: si los empujes que faltan para llevar cada caja a un muelle son más que los que te quedan, ni empiezas,
+    La regla 2 cuenta: si los empujes que faltan para llevar cada caja a un muelle son más que los que te quedan, ni empiezas.
 
 g3_e157.mp3
-    Nueve empujes otra vez, pero en el evento 157. Y sigues buscando, por si hay otra solución,
+    Nueve empujes otra vez, pero en el evento 157. Y sigues buscando, por si hay otra solución.
 
