@@ -1,8 +1,8 @@
 # g3_bodega.py  ---  generacion 3 del equipo
 #
-# Por ahora es una copia exacta de la generacion 2. En la semana 3 le
-# agregan las reglas de su mundo, cada una escrita aqui como implicacion:
-#   Regla 1. Si ..., entonces ...
+# Es la generacion 2 con dos reglas que podan antes de empujar:
+#   Regla 1. Si la caja queda en una esquina que no es muelle, entonces esa decision no lleva a ninguna solucion.
+#   Regla 2. Si los empujes minimos que faltan son mas que los que quedaran, entonces esa decision no lleva a ninguna solucion.
 
 
 # ----------------------------------------------------------------- las reglas
