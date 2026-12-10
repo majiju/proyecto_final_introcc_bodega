@@ -1,6 +1,6 @@
 # Informe del equipo: bodega
 
-Integrantes: Mateo Ramirez Henao y Heidan Camilo Ceballos.
+Integrantes: Mateo Ramirez Henao, Heidan Camilo Ceballos, Camila Andrea Garcia y Maria Jose Gaitan.
 
 ## 1. El mundo
 
