@@ -3,5 +3,5 @@
 * **Mundo:** bodega
 * **Integrante 1:** Mateo Ramirez Henao — GitHub: mateorh19
 * **Integrante 2:** Heidan Camilo Ceballos -GitHub:heidan-sudo
-* **Integrante 2:**  — GitHub:
+* **Integrante 3:** Camila Andrea Garcia -GitHub:CamiGarcia-bit
 * **Integrante 2:**  — GitHub:
